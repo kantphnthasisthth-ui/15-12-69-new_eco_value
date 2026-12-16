@@ -24,7 +24,7 @@ $pge = $_GET['page'] ?? 0;
     .offer {
 	font-family: 'Montserrat', sans-serif;
 	clear: both;
-	background: linear-gradient(135deg, #1e4d8a, #2873af);
+	background-image: url('image/pexels-singkham-178541-1108572.jpg');
 	color: rgba(146,146,146,1.00);
 	padding-left: 115px;
 	padding-top: 15px;
@@ -150,8 +150,8 @@ h2{
   <header> 
   </header>
   <section class="offer"> 
-    <h2 class="logo">OFFER 50%</h2>
-    <p class="brand">REALLY AWESOME DISCOUNTS THIS JULY</p>
+    <h2 class="logo">OFFER PROMOTIONS</h2>
+    <p class="brand">REALLY AWESOME DISCOUNTS THIS CHRISMASRT</p>
   </section>
   <div class="content">  
     </section>
